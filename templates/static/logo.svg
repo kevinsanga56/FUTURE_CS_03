@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Secure File Sharing logo">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0d6efd"/>
+      <stop offset="100%" stop-color="#0b5ed7"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2,2)">
+    <!-- Shield -->
+    <path d="M30 2 L54 10 V26 C54 40 40 50 30 58 C20 50 6 40 6 26 V10 Z" fill="url(#g1)"/>
+    <!-- Lock body -->
+    <rect x="20" y="20" width="20" height="14" rx="2" fill="#fff"/>
+    <!-- Shackle -->
+    <path d="M26 20 A4 4 0 0 1 34 20 V18 A6 6 0 0 0 20 18 V20 A4 4 0 0 1 26 20 Z" fill="#fff"/>
+    <!-- Center keyhole -->
+    <circle cx="30" cy="27" r="1.6" fill="#0b5ed7"/>
+    <rect x="29.2" y="29" width="1.6" height="3.6" rx="0.6" fill="#0b5ed7"/>
+  </g>
+</svg>

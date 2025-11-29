@@ -1,0 +1,121 @@
+/* -------------------
+   General Body
+------------------- */
+body {
+    background-color: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* -------------------
+   Card Styling
+------------------- */
+.card {
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* -------------------
+   Headings
+------------------- */
+h2, h4 {
+    color: #333333;
+    font-weight: 600;
+}
+
+/* -------------------
+   Upload Form
+------------------- */
+input[type="file"] {
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    padding: 6px 10px;
+    width: 100%;
+}
+
+.btn-primary {
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* -------------------
+   Flash Messages
+------------------- */
+.alert {
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+}
+
+/* -------------------
+   Table Styling
+------------------- */
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+}
+
+td {
+    vertical-align: middle;
+    text-align: center;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: #f8f9fa;
+}
+
+/* -------------------
+   Buttons
+------------------- */
+.btn-success {
+    background-color: #28a745;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* -------------------
+   Responsive Design
+------------------- */
+@media (max-width: 768px) {
+    .card {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .btn-primary, .btn-success, .btn-danger {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    form.d-flex.flex-wrap.gap-2 {
+        flex-direction: column;
+    }
+}
